@@ -1,2 +1,8 @@
 # Local-only working notes, experiments, and session logs. Never commit.
 _local/
+
+# Generated reports and briefs (may cite _local/ paths). Never commit.
+_output/
+
+# Python bytecode caches.
+__pycache__/
