@@ -195,10 +195,10 @@ These sources are private to the maintainer, except S3 and S6, so each entry sum
 
 | ID | Title | Resolution | Status | Updated |
 |----|-------|------------|--------|---------|
-| D1 | Package and command name | (none) | Open | (none) |
+| D1 | Package and command name | Option B: package `agent_document_templates`, command `adtpl` | Decided | 2026-12-04 |
 | D2 | How experimental layouts are signalled | (none) | Open | (none) |
 
-### D1: Package and command name (Open)
+### D1: Package and command name (Decided)
 
 **Summary.** Choose the name of the Python package and its commands, now that the repository name is settled.
 
@@ -216,12 +216,13 @@ These sources are private to the maintainer, except S3 and S6, so each entry sum
 
 ---
 
-> **Maintainer decision:** _(pending)_
+> **Maintainer decision:** Decided 2026-12-04 by maintainer
 >
-> * **Status:** Open
-> * **Choice:** (none)
-> * **Reasoning:** (none)
-> * **Decided by / date:** (none)
+> * **Status:** Decided
+> * **Choice:** Option B. The package is `agent_document_templates`, and the command is `adtpl`.
+> * **Reasoning:** The maintainer chose the recommendation. The package name stays descriptive for people who install it, and the command stays quick to type. On 2026-12-04, `adtpl` was free on PyPI and npm, and no GitHub repository had that exact name; `adt` was taken on both registries. In the maintainer's words: "adtpl it is".
+> * **Follow-up:** Build the package under both names in R-01's package work.
+> * **Decided by / date:** maintainer / 2026-12-04
 
 ### D2: How experimental layouts are signalled (Open)
 

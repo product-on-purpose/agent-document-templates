@@ -147,7 +147,7 @@ These sources are private to the maintainer, so each entry summarizes the substa
 |----|-------|------------|--------|---------|
 | D1 | Agent surfaces | (none) | Open | (none) |
 | D2 | First-try pass bar | (none) | Open | (none) |
-| D3 | Skill name | (none) | Open | (none) |
+| D3 | Skill name | Option A: `adtpl`, the command's name | Decided | 2026-12-04 |
 
 ### D1: Agent surfaces (Open)
 
@@ -199,7 +199,7 @@ These sources are private to the maintainer, so each entry summarizes the substa
 > * **Reasoning:** (none)
 > * **Decided by / date:** (none)
 
-### D3: Skill name (Open)
+### D3: Skill name (Decided)
 
 **Summary.** Choose the skill's name, now that the repository name is settled as `agent-document-templates` (decided 2026-12-01).
 
@@ -216,9 +216,10 @@ These sources are private to the maintainer, so each entry summarizes the substa
 
 ---
 
-> **Maintainer decision:** _(pending)_
+> **Maintainer decision:** Decided 2026-12-04 by maintainer
 >
-> * **Status:** Open
-> * **Choice:** (none)
-> * **Reasoning:** (none)
-> * **Decided by / date:** (none)
+> * **Status:** Decided
+> * **Choice:** Option A. The skill takes the command name chosen in R-01's D1 (package and command name), which is `adtpl`.
+> * **Reasoning:** The maintainer chose the recommendation. One decision keeps the package, the command and the skill names consistent.
+> * **Follow-up:** Name the skill after R-01's short command when R-02's skill is built.
+> * **Decided by / date:** maintainer / 2026-12-04
